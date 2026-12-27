@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bulevar Lava Car em Campo Limpo Paulista. Lavagem, polimento e higienização com agendamento pelo WhatsApp.">
+  <title>Bulevar Lava Car</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#07111f;--blue:#087cff;--blue2:#0450b8;--ice:#eaf6ff;--muted:#a8b7c9}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,Arial,sans-serif;background:var(--navy);color:#fff}
+    a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:70px 20px}.narrow{max-width:760px}
+    .top{position:fixed;z-index:20;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#07111fef;border-bottom:1px solid #ffffff12}
+    .top strong{font-size:18px}.top a,.btn{border:0;border-radius:999px;padding:12px 18px;background:#fff;color:#07111f;font-weight:800;text-decoration:none;display:inline-block;cursor:pointer}
+    .btn.blue{background:var(--blue);color:#fff}.btn.outline{background:transparent;border:1px solid #fff;color:#fff}.btn.whatsapp{background:#1fbd63}
+    .hero{min-height:720px;display:grid;align-items:center;text-align:center;padding-top:70px;background:radial-gradient(circle at 50% 38%,#52b2ff 0,#087cff 32%,#064fae 70%,#07111f 100%);overflow:hidden}
+    .hero h1{font-size:clamp(68px,18vw,190px);line-height:.72;margin:70px 0 20px;text-transform:uppercase;letter-spacing:-.055em}
+    .hero h1 span{display:block}.hero h1 span:last-child{margin-left:.12em}.hero p{font-size:clamp(20px,4vw,32px);font-weight:800;text-transform:uppercase;margin:20px 0}
+    .car{width:min(860px,92vw);height:360px;margin:-20px auto 0;position:relative;filter:drop-shadow(0 35px 20px #001)}
+    .car .body{position:absolute;left:8%;right:8%;bottom:65px;height:190px;border-radius:45% 32% 18% 20%;background:linear-gradient(145deg,#ecf1f5,#8c98a3 25%,#182432 58%,#080b10);box-shadow:inset 0 -15px 22px #050607, inset 0 8px 15px #fff8}
+    .car .body:before{content:"";position:absolute;left:24%;top:-92px;width:52%;height:125px;border-radius:70% 70% 8% 8%;background:linear-gradient(150deg,#dceaf3 0 14%,#172b3a 15% 100%);clip-path:polygon(18% 0,76% 0,100% 100%,0 100%)}
+    .car .body:after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:35px;border-radius:50%;background:#0b7dff88;filter:blur(8px)}
+    .wheel{position:absolute;bottom:30px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#dae5ed 0 12%,#202b35 13% 22%,#090b0e 23% 68%,#73808a 69% 72%,#050505 73%);border:5px solid #111}
+    .wheel.left{left:18%}.wheel.right{right:18%}.lights{position:absolute;right:5%;bottom:145px;width:95px;height:24px;border-radius:50%;background:#eafaff;box-shadow:0 0 28px 10px #bcecff}
+    .actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.info{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid #ffffff55;border-bottom:1px solid #ffffff55}.info div{padding:14px 8px;font-size:13px;text-transform:uppercase}.info div+div{border-left:1px solid #ffffff55}
+    h2{font-size:clamp(44px,9vw,88px);line-height:.9;text-transform:uppercase;letter-spacing:-.04em;margin:0 0 24px}.highlight{color:#78c2ff}h3{margin:0}
+    .reasons{display:grid;grid-template-columns:1fr 1fr;gap:20px}.reasons ul{list-style:none;padding:0}.reasons li{border-bottom:1px solid #ffffff22;padding:16px 0}
+    .services{border-top:1px solid #fff}.service{display:grid;grid-template-columns:1fr auto;gap:20px;padding:22px 0;border-bottom:1px solid #ffffff22}.service p{color:var(--muted);margin:6px 0 0}.service a{align-self:center}
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.shot{aspect-ratio:4/3;position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#0b7fff,#102744);display:flex;align-items:center;justify-content:center}.shot strong{font-size:9vw;text-transform:uppercase;color:#fff18}.shot span{position:absolute;left:14px;bottom:12px;font-weight:800}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;color:#07111f;border-radius:22px;padding:22px}label{font-size:13px;font-weight:800}input,select{width:100%;margin-top:5px;border:1px solid #ccd6e0;border-radius:8px;padding:11px;font:16px Archivo,sans-serif}.full{grid-column:1/-1}
+    .faq details{border-bottom:1px solid #ffffff22;padding:18px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted)}
+    footer{text-align:center;padding:50px 20px;background:#050b14}footer p{color:var(--muted)}footer .links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .float{position:fixed;z-index:20;right:16px;bottom:16px;border-radius:999px;padding:13px 18px;background:#18bd62;color:#fff;font-weight:800;text-decoration:none}
+    @media(max-width:700px){.wrap{padding:55px 18px}.hero{min-height:650px}.car{height:270px}.body?{}} 
+    @media(max-width:560px){.reasons,.gallery,form{grid-template-columns:1fr}.info{grid-template-columns:1fr}.info div+div{border-left:0;border-top:1px solid #ffffff55}.full{grid-column:auto}.wheel{width:90px;height:90px}.car{height:220px}.car .body{height:125px;bottom:48px}.car .body:before{height:85px;top:-62px}.wheel{bottom:23px}.lights{bottom:105px;width:70px;height:18px}}
+  </style>
+</head>
+<body>
+  <nav class="top"><strong>BULEVAR LAVA CAR</strong><a class="btn blue" href="#agendar">Agendar</a></nav>
+  <header class="hero">
+    <div class="wrap" style="width:100%">
+      <h1><span>Bule</span><span>var</span></h1>
+      <p>Seu carro com atenção a cada detalhe</p>
+      <div class="car" aria-label="Automóvel preto em lavagem">
+        <div class="body"></div><div class="wheel left"></div><div class="wheel right"></div><div class="lights"></div>
+      </div>
+      <div class="actions">
+        <a class="btn blue" href="#agendar">Agendar lavagem</a>
+        <a class="btn whatsapp" id="wa1" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <div class="info"><div>Horário pelo WhatsApp</div><div>Pix, cartão ou dinheiro</div><div>Vila Tavares</div></div>
+    </div>
+  </header>
+  <main>
+    <section class="wrap reasons">
+      <h2>3 motivos para <span class="highlight">lavar aqui</span></h2>
+      <ul>
+        <li>Lavagem e acabamento com atenção a cada detalhe.</li>
+        <li>Você pede o horário pelo WhatsApp e nós confirmamos.</li>
+        <li>Pague como preferir: Pix, cartão ou dinheiro.</li>
+      </ul>
+    </section>
+    <section class="wrap" id="servicos">
+      <h2>Serviços</h2>
+      <div class="services">
+        <article class="service"><div><h3>Lavagem simples</h3><p>Limpeza externa, rodas e pneus.</p></div><a class="btn blue" href="#agendar">Agendar</a></article>
+        <article class="service"><div><h3>Lavagem completa</h3><p>Por fora e por dentro, com aspiração e vidros.</p></div><a class="btn blue" href="#agendar">Agendar</a></article>
+        <article class="service"><div><h3>Polimento</h3><p>Mais brilho e valorização da pintura.</p></div><a class="btn blue" href="#agendar">Agendar</a></article>
+        <article class="service"><div><h3>Higienização interna</h3><p>Bancos, carpetes e painel.</p></div><a class="btn blue" href="#agendar">Agendar</a></article>
+      </div>
+    </section>
+    <section class="wrap">
+      <h2>Galeria</h2>
+      <div class="gallery">
+        <div class="shot"><strong>Lavagem</strong><span>Acabamento externo</span></div>
+        <div class="shot"><strong>Detalhe</strong><span>Rodas e pneus</span></div>
+      </div>
+    </section>
+    <section class="wrap" id="agendar">
+      <h2>Reserve seu <span class="highlight">horário</span></h2>
+      <p>Envie o pedido pelo WhatsApp e combine o pagamento. O horário vale após confirmação.</p>
+      <form id="form">
+        <label>Seu nome<input id="nome" autocomplete="name" required></label>
+        <label>Modelo do carro<input id="carro" required></label>
+        <label>Serviço<select id="servico"><option>Lavagem simples</option><option>Lavagem completa</option><option>Polimento</option><option>Higienização interna</option></select></label>
+        <label>Pagamento<select id="pagamento"><option>Pix</option><option>Cartão</option><option>Dinheiro</option></select></label>
+        <label>Data<input id="data" type="date" required></label>
+        <label>Horário<input id="hora" type="time" required></label>
+        <div class="full"><button class="btn whatsapp" type="submit">Enviar pedido pelo WhatsApp</button></div>
+      </form>
+    </section>
+    <section class="wrap faq">
+      <h2>Perguntas <span class="highlight">frequentes</span></h2>
+      <details><summary>Preciso agendar?</summary><p>O agendamento pelo WhatsApp ajuda a reservar seu horário.</p></details>
+      <details><summary>Como faço o pagamento?</summary><p>Combine pelo WhatsApp: Pix, cartão ou dinheiro.</p></details>
+      <details><summary>Como escolher o serviço?</summary><p>Envie uma foto do carro pelo WhatsApp e ajude a identificar o cuidado ideal.</p></details>
+    </section>
+  </main>
+  <footer>
+    <h2>Bulevar</h2>
+    <p>Av. Manoel Tavares da Silva, 186 - Vila Tavares<br>Campo Limpo Paulista - SP, 13230-075</p>
+    <div class="links"><a class="btn" id="maps" target="_blank" rel="noopener">Como chegar</a><a class="btn outline" id="waze" target="_blank" rel="noopener">Abrir no Waze</a></div>
+  </footer>
+  <a class="float" id="wa2" target="_blank" rel="noopener">WhatsApp</a>
+  <script>
+    const wa='https://wa.me/5511926603802?text=';
+    const intro=encodeURIComponent('Olá, Bulevar Lava Car! Quero informações.');
+    document.querySelectorAll('#wa1,#wa2').forEach(a=>a.href=wa+intro);
+    document.getElementById('maps').href='https://www.google.com/maps/search/?api=1&query=Av.+Manoel+Tavares+da+Silva,+186,+Campo+Limpo+Paulista+SP';
+    document.getElementById('waze').href='https://waze.com/ul?q=Av.+Manoel+Tavares+da+Silva+186+Campo+Limpo+Paulista&navigate=yes';
+    const data=document.getElementById('data'),hoje=new Date();data.min=new Date(hoje-hoje.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    document.getElementById('form').addEventListener('submit',e=>{
+      e.preventDefault();
+      const nome=document.getElementById('nome').value,carro=document.getElementById('carro').value;
+      const serv=document.getElementById('servico').value,pag=document.getElementById('pagamento').value;
+      const d=data.value.split('-').reverse().join('/'),h=document.getElementById('hora').value;
+      const msg=`Olá! Quero agendar no Bulevar Lava Car.\nNome: ${nome}\nCarro: ${carro}\nServiço: ${serv}\nData: ${d}\nHorário: ${h}\nPagamento: ${pag}`;
+      window.open(wa+encodeURIComponent(msg),'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
